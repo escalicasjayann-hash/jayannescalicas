@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jay Ann Escalicas | Creative Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body{
+    background: linear-gradient(135deg, #a8edea, #fed6e3); /* soft pastel gradient */
+    color:#3a3a3a; /* dark gray for readability */
+    min-height:100vh;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(200,200,200,0.3);
+}
+
+nav h2{
+    letter-spacing:2px;
+    color:#6b5b95; /* soft muted purple */
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+    color:#3a3a3a;
+}
+
+nav ul li:hover{
+    color:#ffb347; /* soft orange highlight */
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    background: linear-gradient(to right, #6b5b95, #b8a9c9); /* soft purple gradient */
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    opacity:0.85;
+    color:#3a3a3a;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.card{
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(12px);
+    padding:35px;
+    border-radius:20px;
+    margin-bottom:30px;
+    transition:0.4s;
+    border: 1px solid rgba(200,200,200,0.3);
+}
+
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+    margin-bottom:15px;
+    color:#6b5b95;
+}
+
+.skills span{
+    display:inline-block;
+    background: #f7cac9; /* soft pastel pink */
+    color:#3a3a3a;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.project strong{
+    color:#6b5b95;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background: rgba(255,255,255,0.6);
+    color:#3a3a3a;
+    margin-top:40px;
+    border-top: 1px solid rgba(200,200,200,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>3NORTH</h2>
+    <ul>
+        <li>About</li>
+        <li>Skills</li>
+        <li>Projects</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Jay Ann Escalicas</h1>
+    <p>BSIT • 3rd Year • Future IT Professional 🚀</p>
+</section>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🎯 Career Objective</h2>
+        <p>
+            Passionate IT student aiming to build innovative digital solutions.
+            I strive to continuously grow in programming, web development,
+            and system design while contributing creative ideas to the tech industry.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🛠 Skills</h2>
+        <div class="skills">
+            <span>Basic HTML</span>
+            <span>CSS</span>
+            <span>GitHub</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📂 Projects</h2>
+        <div class="project">
+            <strong>Personal Portfolio Website</strong>
+        </div>
+        <div class="project">
+            <strong>Mobile Application</strong>
+        
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📞 Contact Information</h2>
+        <p>Email: jayannescalicas@gmail.com</p>
+        <p>Mobile #: 09453757645</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Jay Ann Escalicas | Designed with Creativity 💜
+</footer>
+
+</body>
+</html>
